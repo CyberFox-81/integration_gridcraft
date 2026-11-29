@@ -23,7 +23,7 @@
 set -euo pipefail
 
 APP_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-GRIDCRAFT_REF="${GRIDCRAFT_REF:-e9addf52fe68847e6c1310fcfa5d42b7aa8b9650}"
+GRIDCRAFT_REF="${GRIDCRAFT_REF:-01c94182f5ddf2dfbf30219dba05abacf8f606af}"
 SRC="${1:-$APP_DIR/build/gridcraft}"
 PATCH="$APP_DIR/patches/gridcraft-nextcloud.patch"
 OUT="$APP_DIR/web"
